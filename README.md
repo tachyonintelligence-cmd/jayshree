@@ -1,5 +1,5 @@
 # Jayshree — Digital Visiting Card
 
-Live site: https://tachyonintelligence-cmd.github.io/jayshree/
+Live site: https://jayshree.tachyonintelligence.info/
 
 Generated and published automatically by Digital Card Builder. Edit the card in the builder and republish rather than editing these files by hand.
